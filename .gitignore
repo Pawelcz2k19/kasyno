@@ -1,0 +1,12 @@
+# Compiled binary
+kasyno
+kasyno.exe
+*.o
+*.obj
+
+# Code::Blocks project files (auto-generated)
+*.cbp
+*.depend
+*.layout
+bin/
+obj/
